@@ -1644,7 +1644,7 @@
       },
       "typos": {
         "label": "Tolerância mais ampla a erros de digitação",
-        "body": "Hoje corrige erros de digitação em datas, estados, tipo de consulta e nomes de clientes. A ideia é estender isso a mais tipos de consulta."
+        "body": "Hoje corrige um erro de uma letra (ou duas letras trocadas de lugar) nas palavras do negócio que conhece — meses, estados de documentos, verbos de um comando, nomes de registros e campos — e acrescenta uma linha dizendo como a leu. Se o pedido altera algo no Odoo, essa linha acompanha a proposta e nada acontece até você confirmar. Um nome de cliente, produto, projeto, tarefa, oportunidade ou habilidade que não encontra nunca é escolhido por você: se houver um parecido, ele pergunta “você quis dizer…?”. Ficam sem correção algumas palavras menos comuns (horas extras, comissão, quilometragem), as muito curtas com uma letra errada e os erros que formam outra palavra real; e nem toda busca por nome pergunta ainda. Medido em inglês e espanhol; a ideia é fechar essas lacunas."
       },
       "tracing": {
         "label": "Rastreabilidade mais fina para diagnóstico",

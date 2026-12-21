@@ -1644,7 +1644,7 @@
       },
       "typos": {
         "label": "Tolérance aux fautes de frappe plus large",
-        "body": "Aujourd'hui il corrige les fautes de frappe sur les dates, les états, le type de requête et les noms de clients. L'idée est d'étendre cela à davantage de types de requêtes."
+        "body": "Aujourd'hui il corrige une faute d'une lettre (ou deux lettres inversées) dans les mots métier qu'il connaît — mois, états des documents, verbes d'action, noms d'enregistrements et de champs — et ajoute une ligne indiquant comment il l'a lu. Si la demande modifie quelque chose dans Odoo, cette ligne accompagne la proposition et rien ne se fait sans votre confirmation. Un nom de client, de produit, de projet, de tâche, d'opportunité ou de compétence qu'il ne trouve pas n'est jamais choisi à votre place : s'il en existe un proche, il demande « vouliez-vous dire… ? ». Restent non corrigés certains mots moins courants (heures supplémentaires, commission, kilométrage), les mots très courts avec une lettre fausse et les fautes qui forment un autre mot réel ; et toutes les recherches par nom ne posent pas encore la question. Mesuré en anglais et en espagnol ; l'idée est de combler ces manques."
       },
       "tracing": {
         "label": "Traçabilité plus fine pour le diagnostic",

@@ -1644,7 +1644,7 @@
       },
       "typos": {
         "label": "Breitere Tippfehler-Toleranz",
-        "body": "Heute korrigiert er Tippfehler bei Datumsangaben, Status, Anfragetyp und Kundennamen. Die Idee ist, das auf mehr Anfragetypen auszuweiten."
+        "body": "Heute korrigiert er einen Fehler in einem Buchstaben (oder zwei vertauschte Buchstaben) in den Geschäftswörtern, die er kennt – Monate, Belegstatus, Befehlsverben, Namen von Datensätzen und Feldern – und ergänzt eine Zeile, die sagt, wie er es gelesen hat. Ändert die Anfrage etwas in Odoo, steht diese Zeile beim Vorschlag, und nichts passiert, bevor Sie bestätigen. Einen Kunden-, Produkt-, Projekt-, Aufgaben-, Chancen- oder Kompetenznamen, den er nicht findet, wählt er nie für Sie aus: Gibt es einen ähnlichen, fragt er „Meinten Sie …?“. Unkorrigiert bleiben manche weniger gängigen Wörter (Überstunden, Provision, Kilometergeld), sehr kurze Wörter mit einem falschen Buchstaben und Tippfehler, die ein anderes echtes Wort ergeben; und noch nicht jede Namenssuche fragt nach. Gemessen in Englisch und Spanisch; die Idee ist, diese Lücken zu schließen."
       },
       "tracing": {
         "label": "Feineres Tracing für die Diagnose",

@@ -1644,7 +1644,7 @@
       },
       "typos": {
         "label": "Tolerancia a errores de tipeo más amplia",
-        "body": "Hoy corrige errores de tipeo en fechas, estados, tipo de consulta y nombres de clientes. La idea es extenderlo a más tipos de consulta."
+        "body": "Hoy corrige un error de una letra (o dos letras cambiadas de lugar) en las palabras del negocio que conoce —meses, estados de documentos, verbos de una orden, nombres de registros y campos— y agrega una línea que dice cómo la leyó. Si el pedido cambia algo en Odoo, esa línea acompaña la propuesta y no se hace nada hasta que confirmas. Un nombre de cliente, producto, proyecto, tarea, oportunidad o habilidad que no encuentra nunca lo elige por ti: si hay uno parecido, pregunta «¿quisiste decir…?». Quedan sin corregir algunas palabras menos comunes (comisión, seguridad, kilometraje), las muy cortas con una letra mal y los errores que forman otra palabra real; y no todas las búsquedas por nombre preguntan todavía. Medido en inglés y español; la idea es cerrar esos huecos."
       },
       "tracing": {
         "label": "Trazabilidad más fina para diagnóstico",
