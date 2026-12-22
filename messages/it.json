@@ -1644,7 +1644,7 @@
       },
       "typos": {
         "label": "Tolleranza agli errori di battitura più ampia",
-        "body": "Oggi corregge gli errori di battitura su date, stati, tipo di richiesta e nomi dei clienti. L'idea è estenderlo a più tipi di richiesta."
+        "body": "Oggi corregge un errore di una lettera (o due lettere invertite) nelle parole di business che conosce — mesi, stati dei documenti, verbi di un comando, nomi di record e campi — e aggiunge una riga che dice come l'ha letta. Se la richiesta modifica qualcosa in Odoo, quella riga accompagna la proposta e non succede nulla finché non confermi. Un nome di cliente, prodotto, progetto, attività, opportunità o competenza che non trova non viene mai scelto al posto tuo: se ce n'è uno simile, chiede «intendevi…?». Restano non corrette alcune parole meno comuni (straordinari, provvigione, chilometraggio), quelle molto corte con una lettera sbagliata e gli errori che formano un'altra parola vera; e non tutte le ricerche per nome fanno ancora la domanda. Misurato in inglese e spagnolo; l'idea è colmare queste lacune."
       },
       "tracing": {
         "label": "Tracciabilità più fine per la diagnosi",

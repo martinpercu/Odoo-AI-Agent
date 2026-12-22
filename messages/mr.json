@@ -1644,7 +1644,7 @@
       },
       "typos": {
         "label": "Broader typo tolerance",
-        "body": "Today it fixes typos in dates, states, query type and customer names. The idea is to extend that to more query types."
+        "body": "Today it fixes a one-letter slip (or two swapped letters) in the business words it knows — months, document statuses, command verbs, record and field names — and adds a line saying how it read it. If the request changes something in Odoo, that line comes with the proposal and nothing happens until you confirm. A customer, product, project, task, opportunity or skill name it can't find is never picked for you: when a close one exists, it asks “did you mean…?”. Still left as written: some less common words (overtime, commission, mileage), very short words with a wrong letter, and typos that spell another real word; and not every name search asks yet. Measured in English and Spanish; the idea is to close those gaps."
       },
       "tracing": {
         "label": "Finer tracing for diagnostics",
