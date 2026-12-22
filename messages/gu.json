@@ -1212,8 +1212,8 @@
         "item2Body": "No LLM tokens to pass on. Fixed per-seat pricing — clean margin.",
         "item3Label": "Full white-label",
         "item3Body": "Your clients see your brand. TheOdooAgent and MCP servers stay invisible.",
-        "item4Label": "Exact numbers, no hallucinations",
-        "item4Body": "The system calculates; the LLM only writes. You can show it in a client demo and trust the output."
+        "item4Label": "Numbers calculated by the system",
+        "item4Body": "The system calculates every total and the LLM puts it into words. You can show it in a client demo and trust the output."
       },
       "partner": {
         "heading": "Business model",
@@ -1507,7 +1507,7 @@
     },
     "coverage": {
       "heading": "Functional coverage by Odoo domain",
-      "lead": "This isn't a generic Odoo chatbot. Requests are handled by a deterministic engine (keywords and rules) that knows precisely which models and fields to target in each domain. The language model (LLM) is used solely at the end to draft the response.",
+      "lead": "An agent specialised in Odoo. Every request goes first through a deterministic engine (keywords and rules) that knows which models and fields to target in each domain. The language model (LLM) drafts the response and backs up the rules when it takes recognising the area of a question or reading the data of an operation.",
       "writeNote": "Every write operation, in every domain, goes through an explicit human confirmation before it runs against Odoo.",
       "modelsLabel": "Models",
       "readLabel": "Read",
@@ -1619,8 +1619,8 @@
         "body": "When an instance is connected, the system verifies the URL points to a real public address before attempting the handshake, and rejects internal or private addresses. Nobody can use the connector as a way into an internal network."
       },
       "deterministic": {
-        "label": "Rules first, AI last",
-        "body": "Classifying what is being asked is resolved with deterministic rules. The language model only comes in at the end, to write: never to decide what to write into Odoo, and never to do arithmetic. Totals and calculations are done by the backend, so no model can invent a number."
+        "label": "Rules first, AI as support",
+        "body": "Every request is first classified with deterministic rules. When they need support, the language model recognises the area of the question or reads the data you typed, including the data in a document you upload. Then it writes the answer. Totals and calculations come from the backend, and every write waits for your confirmation before it reaches Odoo."
       },
       "timeouts": {
         "label": "Timeouts on every Odoo call",

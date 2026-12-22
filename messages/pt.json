@@ -1212,8 +1212,8 @@
         "item2Body": "Sem tokens de LLM para repassar. Preço fixo por seat — margem limpa.",
         "item3Label": "White-label completo",
         "item3Body": "Seus clientes veem a sua marca. TheOdooAgent e servidores MCP permanecem invisíveis.",
-        "item4Label": "Números exatos, sem alucinações",
-        "item4Body": "O sistema calcula; o LLM apenas redige. Você pode mostrar em uma demonstração ao cliente com confiança."
+        "item4Label": "Números calculados pelo sistema",
+        "item4Body": "O sistema calcula cada total e o LLM o conta em palavras. Você pode mostrar em uma demonstração ao cliente com confiança."
       },
       "partner": {
         "heading": "Modelo de negócio",
@@ -1507,7 +1507,7 @@
     },
     "coverage": {
       "heading": "Cobertura funcional por domínio do Odoo",
-      "lead": "Não se trata de um chatbot genérico de Odoo. A solicitação é resolvida por meio de um motor determinístico (palavras-chave e regras) que sabe exatamente quais modelos e campos acessar em cada domínio. O modelo de linguagem (LLM) é utilizado exclusivamente no final para redigir a resposta.",
+      "lead": "Um agente especializado em Odoo. Cada solicitação passa primeiro por um motor determinístico (palavras-chave e regras) que sabe quais modelos e campos acessar em cada domínio. O modelo de linguagem (LLM) redige a resposta e apoia as regras quando é preciso reconhecer a área de uma pergunta ou ler os dados de uma operação.",
       "writeNote": "Qualquer operação de escrita, em qualquer domínio, passa por uma confirmação humana explícita antes de ser executada no Odoo.",
       "modelsLabel": "Modelos",
       "readLabel": "Leitura",
@@ -1619,8 +1619,8 @@
         "body": "Ao conectar uma instância, o sistema verifica que a URL aponta para um endereço público real antes de tentar a conexão e rejeita endereços internos ou privados. Ninguém pode usar o conector como porta de entrada para uma rede interna."
       },
       "deterministic": {
-        "label": "Regras primeiro, IA no final",
-        "body": "A classificação do que está sendo pedido é resolvida com regras determinísticas. O modelo de linguagem entra apenas no final, para redigir: nunca para decidir o que escrever no Odoo nem para fazer contas. Os totais e os cálculos são feitos pelo backend, para que nenhum modelo possa inventar um número."
+        "label": "Regras primeiro, IA como apoio",
+        "body": "Cada pedido é classificado primeiro com regras determinísticas. Quando elas precisam de apoio, o modelo de linguagem reconhece a área da pergunta ou lê os dados que você escreveu, inclusive os de um documento que você envia. Depois redige a resposta. Os totais e os cálculos vêm do backend, e cada escrita aguarda a sua confirmação antes de chegar ao Odoo."
       },
       "timeouts": {
         "label": "Timeouts em cada chamada ao Odoo",
