@@ -1173,7 +1173,7 @@
       "title": "Estás probando TheOdooAgent",
       "subtitle": "Estás en un Odoo de ejemplo, con la vista de implementador. Con «Ver como cliente» ves lo que verían tus clientes.",
       "chips": {
-        "anyOdoo": "Community & Enterprise v12–v19 · White-label · IA incluida"
+        "anyOdoo": "Community & Enterprise v14–v19 · White-label · IA incluida"
       },
       "tryThisLabel": "Prueba esto",
       "tryThis": {
@@ -1206,7 +1206,7 @@
       },
       "different": {
         "heading": "Por qué funciona en tu práctica",
-        "item1Label": "Community y Enterprise, v12 a v19",
+        "item1Label": "Community y Enterprise, v14 a v19",
         "item1Body": "Funciona con el Odoo de todos tus clientes actuales, sin pedirles migración.",
         "item2Label": "Costo de IA incluido",
         "item2Body": "Sin tokens de LLM que trasladar. Precio fijo por seat — margen limpio.",
@@ -1245,7 +1245,7 @@
         "q4": "¿Los datos se usan para entrenar la IA?",
         "a4": "No. Operamos con Zero Data Retention en OpenAI: el contenido de las llamadas a la API no se guarda ni se usa para entrenar ningún modelo.",
         "q5": "¿Qué versiones de Odoo soporta?",
-        "a5": "Odoo 12 a 19, Community y Enterprise.",
+        "a5": "Odoo 14 a 19, Community y Enterprise.",
         "q6": "¿Cuánto le cobro a mis clientes?",
         "a6": "Tú defines el precio. TheOdooAgent te cobra por seat activo; la diferencia es tu margen."
       },
