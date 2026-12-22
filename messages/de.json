@@ -1173,7 +1173,7 @@
       "title": "Sie testen TheOdooAgent",
       "subtitle": "Sie sind in einem Beispiel-Odoo, in der Implementierer-Ansicht. Mit „Kundenansicht“ sehen Sie, was Ihre Kunden sehen würden.",
       "chips": {
-        "anyOdoo": "Community & Enterprise v12–v19 · White-Label · KI inklusive"
+        "anyOdoo": "Community & Enterprise v14–v19 · White-Label · KI inklusive"
       },
       "tryThisLabel": "Probieren Sie das",
       "tryThis": {
@@ -1206,7 +1206,7 @@
       },
       "different": {
         "heading": "Warum es in Ihre Praxis passt",
-        "item1Label": "Community & Enterprise, v12–v19",
+        "item1Label": "Community & Enterprise, v14–v19",
         "item1Body": "Funktioniert mit dem Odoo aller Ihrer Kunden heute — keine Migration erforderlich.",
         "item2Label": "KI-Kosten inklusive",
         "item2Body": "Keine LLM-Tokens weiterzugeben. Fester Preis pro Seat — saubere Marge.",
@@ -1245,7 +1245,7 @@
         "q4": "Werden Daten zum Training der KI verwendet?",
         "a4": "Nein. Wir verwenden OpenAI mit aktivierter Zero Data Retention: API-Aufruf-Inhalte werden weder gespeichert noch zum Training verwendet.",
         "q5": "Welche Odoo-Versionen werden unterstützt?",
-        "a5": "Odoo 12 bis 19, Community und Enterprise.",
+        "a5": "Odoo 14 bis 19, Community und Enterprise.",
         "q6": "Wie viel berechne ich meinen Kunden?",
         "a6": "Sie setzen den Preis. TheOdooAgent berechnet Ihnen pro aktivem Seat; die Differenz ist Ihre Marge."
       },
