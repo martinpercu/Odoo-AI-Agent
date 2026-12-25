@@ -1520,7 +1520,7 @@
         "w2": "Opportunities: move stage, mark won or lost with a reason, assign a salesperson",
         "w3": "Convert a lead into an opportunity",
         "w4": "Create an opportunity from scratch (customer, amount, closing date, team, salesperson, stage, existing tags), schedule a call, a meeting or a to-do on the date you ask for (“tomorrow”, “on Friday”, “in 3 days”), and move an opportunity to another stage or reassign it by name — even when several share a name (“the one in Outreach”, “#809”)",
-        "w5": "Email: send a quotation to its customer, or to another contact by their address, with its PDF. If it goes to someone else, the proposal says whose document it is; if the address belongs to nobody, it offers to create the contact. It is marked as sent in Odoo when the message is prepared.",
+        "w5": "Email: send a quotation to its customer, or to another contact by name or address, with its PDF. If it goes to someone else, the proposal says whose document it is; if the address belongs to nobody, it offers to create the contact. It is marked as sent in Odoo when the message is prepared.",
         "limit": "Not available yet: deleting opportunities over chat. Sending a quotation by email is offered on your own instance (you confirm first); in the demo it isn't offered."
       },
       "finance": {
@@ -1530,7 +1530,7 @@
         "w2": "Existing invoices: validate (post) and cancel, also by number",
         "w3": "Post several draft invoices at once, for a customer or a period (up to 20), listed with their total before you confirm",
         "w4": "Payments: register a payment on one or more unpaid invoices, oldest first, with the amount (or the full balance) and the journal shown before you confirm. Also on an invoice named by its number.",
-        "w5": "Email: send a customer invoice to its customer, or to another contact by their address, with its PDF. If it goes to someone else, the proposal says whose document it is; if the address belongs to nobody, it offers to create the contact. The chat shows who receives it and from which address, and you confirm before anything is sent.",
+        "w5": "Email: send a customer invoice to its customer, or to another contact by name or address, with its PDF. If it goes to someone else, the proposal says whose document it is; if the address belongs to nobody, it offers to create the contact. The chat shows who receives it and from which address, and you confirm before anything is sent.",
         "limit": "Sending by email from your own Odoo is offered on your instance: you confirm first, and the chat says what Odoo did with the message (queued, sent, or why it failed). In the demo it isn't offered; if it's asked for there, the chat says so plainly and shows what helps instead, such as the customer's unpaid invoices, oldest first."
       },
       "inventory": {

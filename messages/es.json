@@ -1520,7 +1520,7 @@
         "w2": "Oportunidades: cambiar de etapa, marcar ganada o perdida con motivo, asignar vendedor",
         "w3": "Convertir un lead en oportunidad",
         "w4": "Crear una oportunidad desde cero (cliente, monto, fecha de cierre, equipo, vendedor, etapa, etiquetas que ya existan), agendar una llamada, una reunión o una tarea en la fecha que pidas (“mañana”, “el viernes”, “en 3 días”), y mover una oportunidad de etapa o reasignarla por nombre, aunque haya varias con el mismo nombre (“la que está en Outreach”, “#809”)",
-        "w5": "Correo: mandar un presupuesto a su cliente o a otro contacto por su dirección, con su PDF. Si va a otro, la propuesta dice de quién es el documento; si la dirección no es de nadie, ofrece crear el contacto. Queda marcado como enviado en Odoo al preparar el mensaje.",
+        "w5": "Correo: mandar un presupuesto a su cliente o a otro contacto, por su nombre o su dirección, con su PDF. Si va a otro, la propuesta dice de quién es el documento; si la dirección no es de nadie, ofrece crear el contacto. Queda marcado como enviado en Odoo al preparar el mensaje.",
         "limit": "Todavía no disponible: borrar oportunidades por chat. Mandar un presupuesto por mail se ofrece en tu propio Odoo (confirmas antes); en el demo no se ofrece."
       },
       "finance": {
@@ -1530,7 +1530,7 @@
         "w2": "Facturas existentes: validar (publicar) y cancelar, también por su número",
         "w3": "Publicar varias facturas en borrador de una vez, de un cliente o de un período (hasta 20), con la lista y el total antes de confirmar",
         "w4": "Cobros: registrar un pago sobre una o varias facturas impagas, la más vieja primero, con el monto (o el saldo completo) y el diario antes de confirmar. También sobre una factura nombrada por su número.",
-        "w5": "Correo: mandar una factura de cliente a su cliente o a otro contacto por su dirección, con su PDF. Si va a otro, la propuesta dice de quién es el documento; si la dirección no es de nadie, ofrece crear el contacto. El chat muestra a quién llega y desde qué dirección, y nada sale sin tu confirmación.",
+        "w5": "Correo: mandar una factura de cliente a su cliente o a otro contacto, por su nombre o su dirección, con su PDF. Si va a otro, la propuesta dice de quién es el documento; si la dirección no es de nadie, ofrece crear el contacto. El chat muestra a quién llega y desde qué dirección, y nada sale sin tu confirmación.",
         "limit": "Mandar por mail desde tu propio Odoo se ofrece en tu instancia: confirmas antes, y el chat dice qué hizo Odoo con el mensaje (en cola, enviado o por qué falló). En el demo no se ofrece; si lo piden allí, el chat lo dice con claridad y muestra qué ayuda, como las facturas impagas del cliente, la más vieja primero."
       },
       "inventory": {

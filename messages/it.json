@@ -1520,7 +1520,7 @@
         "w2": "Opportunità: cambiare fase, segnare vinta o persa con motivo, assegnare un venditore",
         "w3": "Convertire un lead in opportunità",
         "w4": "Creare un'opportunità da zero (cliente, importo, data di chiusura, team, venditore, fase ed etichette già esistenti), pianificare una chiamata, una riunione o un'attività nella data richiesta («domani», «venerdì», «tra 3 giorni»), e spostare un'opportunità di fase o riassegnarla per nome, anche quando più di una ha lo stesso nome («quella in Outreach», «#809»)",
-        "w5": "Email: inviare un preventivo al cliente o a un altro contatto tramite il suo indirizzo, con il suo PDF. Se va a qualcun altro, la proposta dice di chi è il documento; se l'indirizzo non è di nessuno, propone di creare il contatto. In Odoo risulta come inviato già al momento di preparare il messaggio.",
+        "w5": "Email: inviare un preventivo al cliente o a un altro contatto tramite il suo nome o indirizzo, con il suo PDF. Se va a qualcun altro, la proposta dice di chi è il documento; se l'indirizzo non è di nessuno, propone di creare il contatto. In Odoo risulta come inviato già al momento di preparare il messaggio.",
         "limit": "Non ancora disponibile: eliminare opportunità via chat. Inviare un preventivo via email è offerto sulla propria istanza di Odoo (conferma prima); nella demo non è offerto."
       },
       "finance": {
@@ -1530,7 +1530,7 @@
         "w2": "Fatture esistenti: validare (registrare) e annullare, anche tramite il numero",
         "w3": "Registrare più fatture in bozza in una volta, di un cliente o di un periodo (fino a 20), con l'elenco e il totale prima di confermare",
         "w4": "Incassi: registrare un pagamento su una o più fatture non pagate, la più vecchia per prima, con l'importo (o il saldo intero) e il giornale mostrati prima di confermare. Anche su una fattura indicata con il suo numero.",
-        "w5": "Email: inviare una fattura al cliente o a un altro contatto tramite il suo indirizzo, con il suo PDF. Se va a qualcun altro, la proposta dice di chi è il documento; se l'indirizzo non è di nessuno, propone di creare il contatto. La chat mostra a chi arriva e da quale indirizzo, e nulla parte senza conferma.",
+        "w5": "Email: inviare una fattura al cliente o a un altro contatto tramite il suo nome o indirizzo, con il suo PDF. Se va a qualcun altro, la proposta dice di chi è il documento; se l'indirizzo non è di nessuno, propone di creare il contatto. La chat mostra a chi arriva e da quale indirizzo, e nulla parte senza conferma.",
         "limit": "L'invio per email dall'Odoo della propria istanza è offerto su di essa: conferma prima, e la chat dice cosa ha fatto Odoo con il messaggio (in coda, inviato o perché è fallito). Nella demo non è offerto; se viene chiesto lì, la chat lo dice chiaramente e mostra cosa aiuta invece, come le fatture non pagate del cliente, la più vecchia per prima."
       },
       "inventory": {

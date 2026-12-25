@@ -1520,7 +1520,7 @@
         "w2": "Verkaufschancen: Phase wechseln, als gewonnen oder verloren mit Grund markieren, Vertriebsmitarbeiter zuweisen",
         "w3": "Einen Lead in eine Verkaufschance umwandeln",
         "w4": "Eine Opportunity von Grund auf anlegen (Kunde, Betrag, Abschlussdatum, Team, Verkäufer, Phase, bereits vorhandene Tags), einen Anruf, ein Meeting oder eine Aufgabe zum genannten Termin planen („morgen“, „am Freitag“, „in 3 Tagen“) sowie eine Opportunity in eine andere Phase verschieben oder sie anhand des Namens neu zuweisen, auch wenn mehrere denselben Namen haben („die in Outreach“, „#809“)",
-        "w5": "E-Mail: ein Angebot an den Kunden oder an einen anderen Kontakt über dessen Adresse senden, mit PDF. Geht es an jemand anderen, sagt der Vorschlag, zu wem das Dokument gehört; gehört die Adresse zu niemandem, wird angeboten, den Kontakt anzulegen. In Odoo wird es als gesendet markiert, sobald die Nachricht vorbereitet ist.",
+        "w5": "E-Mail: ein Angebot an den Kunden oder an einen anderen Kontakt über dessen Namen oder Adresse senden, mit PDF. Geht es an jemand anderen, sagt der Vorschlag, zu wem das Dokument gehört; gehört die Adresse zu niemandem, wird angeboten, den Kontakt anzulegen. In Odoo wird es als gesendet markiert, sobald die Nachricht vorbereitet ist.",
         "limit": "Noch nicht verfügbar: Opportunities über den Chat löschen. Ein Angebot per E-Mail zu senden wird auf der eigenen Odoo-Instanz angeboten (Bestätigung vorher); in der Demo wird es nicht angeboten."
       },
       "finance": {
@@ -1530,7 +1530,7 @@
         "w2": "Bestehende Rechnungen: validieren (buchen) und stornieren, auch über die Nummer",
         "w3": "Mehrere Entwurfsrechnungen auf einmal buchen, für einen Kunden oder einen Zeitraum (bis zu 20), mit Liste und Summe vor der Bestätigung",
         "w4": "Zahlungseingänge: eine Zahlung auf eine oder mehrere offene Rechnungen buchen, die älteste zuerst, mit Betrag (oder vollem Saldo) und Journal, vor der Bestätigung angezeigt. Auch auf eine Rechnung, die mit ihrer Nummer genannt wird.",
-        "w5": "E-Mail: eine Kundenrechnung an ihren Kunden oder an einen anderen Kontakt über dessen Adresse senden, mit PDF. Geht sie an jemand anderen, sagt der Vorschlag, zu wem das Dokument gehört; gehört die Adresse zu niemandem, wird angeboten, den Kontakt anzulegen. Der Chat zeigt, an wen und von welcher Adresse sie geht, und nichts wird ohne Bestätigung gesendet.",
+        "w5": "E-Mail: eine Kundenrechnung an ihren Kunden oder an einen anderen Kontakt über dessen Namen oder Adresse senden, mit PDF. Geht sie an jemand anderen, sagt der Vorschlag, zu wem das Dokument gehört; gehört die Adresse zu niemandem, wird angeboten, den Kontakt anzulegen. Der Chat zeigt, an wen und von welcher Adresse sie geht, und nichts wird ohne Bestätigung gesendet.",
         "limit": "Versand per E-Mail über das Odoo der eigenen Instanz wird dort angeboten: Bestätigung vorher, und der Chat meldet, was Odoo mit der Nachricht gemacht hat (in der Warteschlange, gesendet oder warum es fehlgeschlagen ist). In der Demo wird es nicht angeboten; wenn danach gefragt wird, sagt der Chat das klar und zeigt stattdessen, was hilft, etwa die offenen Rechnungen des Kunden, die älteste zuerst."
       },
       "inventory": {
