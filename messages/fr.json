@@ -1520,7 +1520,7 @@
         "w2": "Opportunités : changer d'étape, marquer gagnée ou perdue avec un motif, assigner un vendeur",
         "w3": "Convertir une piste en opportunité",
         "w4": "Créer une opportunité de zéro (client, montant, date de clôture, équipe, vendeur, étape, étiquettes déjà existantes), planifier un appel, une réunion ou une tâche à la date demandée (« demain », « vendredi », « dans 3 jours »), et faire passer une opportunité à une autre étape ou la réassigner par son nom, même quand plusieurs ont le même nom (« celle qui est en Outreach », « #809 »)",
-        "w5": "Courriel : envoyer un devis à son client, ou à un autre contact par son adresse, avec son PDF. S'il part vers quelqu'un d'autre, la proposition indique à qui appartient le document ; si l'adresse n'est celle de personne, il propose de créer le contact. Il est marqué comme envoyé dans Odoo dès que le message est préparé.",
+        "w5": "Courriel : envoyer un devis à son client, ou à un autre contact par son nom ou son adresse, avec son PDF. S'il part vers quelqu'un d'autre, la proposition indique à qui appartient le document ; si l'adresse n'est celle de personne, il propose de créer le contact. Il est marqué comme envoyé dans Odoo dès que le message est préparé.",
         "limit": "Pas encore disponible : supprimer des opportunités par le chat. Envoyer un devis par e-mail est proposé sur l'instance Odoo elle-même (confirmation préalable) ; dans la démo, ce n'est pas proposé."
       },
       "finance": {
@@ -1530,7 +1530,7 @@
         "w2": "Factures existantes : valider (comptabiliser) et annuler, y compris par leur numéro",
         "w3": "Comptabiliser plusieurs factures en brouillon d'un coup, pour un client ou une période (jusqu'à 20), avec la liste et le total avant de confirmer",
         "w4": "Encaissements : enregistrer un paiement sur une ou plusieurs factures impayées, la plus ancienne d'abord, avec le montant (ou le solde complet) et le journal affichés avant confirmation. Également sur une facture désignée par son numéro.",
-        "w5": "Courriel : envoyer une facture client à son client, ou à un autre contact par son adresse, avec son PDF. Si elle part vers quelqu'un d'autre, la proposition indique à qui appartient le document ; si l'adresse n'est celle de personne, il propose de créer le contact. Le chat indique à qui elle arrive et depuis quelle adresse, et rien ne part sans confirmation préalable.",
+        "w5": "Courriel : envoyer une facture client à son client, ou à un autre contact par son nom ou son adresse, avec son PDF. Si elle part vers quelqu'un d'autre, la proposition indique à qui appartient le document ; si l'adresse n'est celle de personne, il propose de créer le contact. Le chat indique à qui elle arrive et depuis quelle adresse, et rien ne part sans confirmation préalable.",
         "limit": "L'envoi par e-mail depuis l'Odoo de l'instance est proposé sur celle-ci : confirmation préalable, et le chat indique ce qu'Odoo a fait du message (en file d'attente, envoyé, ou la raison de l'échec). Dans la démo, ce n'est pas proposé ; si on le demande, le chat le dit clairement et montre ce qui aide à la place, comme les factures impayées du client, la plus ancienne d'abord."
       },
       "inventory": {
